@@ -1,0 +1,25 @@
+# Dependencies
+node_modules
+.pnp
+.pnp.*
+
+# Production build
+dist
+dist-ssr
+
+# Local & environment files
+.env
+.env.*
+*.local
+
+# Editor & OS artifacts
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+*.log
