@@ -110,9 +110,4 @@ npm run build
 
 ### Deploying to Vercel
 
-1. Push this repository to GitHub, GitLab, or Bitbucket.
-2. Import the project in the **Vercel Dashboard**.
-3. Vercel automatically detects the **Vite** framework preset:
-   - **Build Command:** `npm run build`
-   - **Output Directory:** `dist`
-4. Click **Deploy** — the pre-populated demo dataset renders immediately on first load with zero environment variables required.
+https://careerpulse-puce.vercel.app/
